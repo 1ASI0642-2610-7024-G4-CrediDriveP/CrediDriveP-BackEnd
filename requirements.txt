@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+
+sqlalchemy
+pymysql
+
+python-dotenv
+
+pydantic
+pydantic[email]
+
+passlib[bcrypt]
+bcrypt
+
+python-jose[cryptography]
