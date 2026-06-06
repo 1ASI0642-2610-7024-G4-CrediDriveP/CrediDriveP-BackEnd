@@ -1,6 +1,6 @@
 """Núcleo de matemática financiera. Sigue fórmulas de Cap 4 del informe.
 
-Todas las funciones reciben/devuelven floats. Conversión a Decimal pa persistir
+Todas las funciones reciben/devuelven floats. Conversión a Decimal para persistir
 ocurre en el caller. Las tasas decimales (0.14 = 14%).
 """
 from __future__ import annotations

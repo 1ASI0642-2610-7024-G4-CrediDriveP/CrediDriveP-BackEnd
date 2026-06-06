@@ -27,7 +27,7 @@ class LoanPlan(Base):
     grace_months = Column(Integer, nullable=False, default=0)
     payment_method = Column(Enum(PaymentMethod), nullable=False, default=PaymentMethod.FRENCH)
     balloon_percentage = Column(Numeric(5, 4), nullable=True, comment="0.30 = 30% precio como cuota final")
-    cok_annual = Column(Numeric(8, 6), nullable=False, comment="COK pa VAN, decimal anual")
+    cok_annual = Column(Numeric(8, 6), nullable=False, comment="COK para VAN, decimal anual")
     is_active = Column(Boolean, nullable=False, default=True)
 
     insurances = relationship("LoanPlanInsurance", back_populates="plan", cascade="all, delete-orphan")
